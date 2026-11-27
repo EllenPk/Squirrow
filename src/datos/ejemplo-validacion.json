@@ -1,0 +1,826 @@
+{
+ "generado": "2026-11-21",
+ "corte": 14,
+ "parametros": {
+  "meta": 15,
+  "fraccionVirtual": 0.5,
+  "fraccionAgendable": 0.15,
+  "replicas": 8
+ },
+ "pronostico": {
+  "modelo": {
+   "errorDia": 0.105,
+   "errorOficinaDia": 0.215,
+   "errorOficinaHora": 0.36
+  },
+  "ingenuo": {
+   "errorDia": 0.162,
+   "errorOficinaDia": 0.276,
+   "errorOficinaHora": 0.427
+  },
+  "dias": [
+   {
+    "fecha": "2026-05-19",
+    "real": 1344,
+    "modelo": 1001,
+    "ingenuo": 986
+   },
+   {
+    "fecha": "2026-05-20",
+    "real": 1075,
+    "modelo": 959,
+    "ingenuo": 847
+   },
+   {
+    "fecha": "2026-05-21",
+    "real": 999,
+    "modelo": 834,
+    "ingenuo": 770
+   },
+   {
+    "fecha": "2026-05-22",
+    "real": 701,
+    "modelo": 647,
+    "ingenuo": 608
+   },
+   {
+    "fecha": "2026-05-25",
+    "real": 1455,
+    "modelo": 1394,
+    "ingenuo": 1157
+   },
+   {
+    "fecha": "2026-05-26",
+    "real": 1287,
+    "modelo": 1293,
+    "ingenuo": 1344
+   },
+   {
+    "fecha": "2026-05-27",
+    "real": 1252,
+    "modelo": 1116,
+    "ingenuo": 1075
+   },
+   {
+    "fecha": "2026-05-28",
+    "real": 1134,
+    "modelo": 987,
+    "ingenuo": 999
+   },
+   {
+    "fecha": "2026-05-29",
+    "real": 743,
+    "modelo": 725,
+    "ingenuo": 701
+   }
+  ]
+ },
+ "simulador": {
+  "diasCalibracion": [
+   "2026-05-04",
+   "2026-05-22"
+  ],
+  "diasPrueba": [
+   "2026-05-25",
+   "2026-05-29"
+  ],
+  "factores": {
+   "carmen-de-bolivar": 0.765,
+   "cartagena": 1.216,
+   "caucasia": 0.906,
+   "cerete": 0.873,
+   "corozal": 1.048,
+   "lorica": 0.648,
+   "magangue": 0.801,
+   "mompox": 0.779,
+   "monteria": 1.094,
+   "planeta-rica": 0.736,
+   "sahagun": 0.859,
+   "sincelejo": 1.287,
+   "tolu": 0.766,
+   "turbaco": 0.892
+  },
+  "prueba": {
+   "casos": 70,
+   "correlacion": 0.921,
+   "errorAbsolutoMedio": 7.599,
+   "esperaReal": 24.453,
+   "esperaSimulada": 21.28,
+   "horasReal": 3840.5,
+   "horasSimuladas": 3353.31,
+   "abandonoReal": 0.061,
+   "abandonoSimulado": 0.035,
+   "correlacionSinCalibrar": 0.679,
+   "errorSinCalibrar": 11.911
+  },
+  "pares": [
+   {
+    "oficina": "carmen-de-bolivar",
+    "fecha": "2026-05-25",
+    "real": 9.3,
+    "simulada": 1.6
+   },
+   {
+    "oficina": "carmen-de-bolivar",
+    "fecha": "2026-05-26",
+    "real": 17.6,
+    "simulada": 13
+   },
+   {
+    "oficina": "carmen-de-bolivar",
+    "fecha": "2026-05-27",
+    "real": 17,
+    "simulada": 11
+   },
+   {
+    "oficina": "carmen-de-bolivar",
+    "fecha": "2026-05-28",
+    "real": 3.1,
+    "simulada": 2.5
+   },
+   {
+    "oficina": "carmen-de-bolivar",
+    "fecha": "2026-05-29",
+    "real": 12.7,
+    "simulada": 2.4
+   },
+   {
+    "oficina": "cartagena",
+    "fecha": "2026-05-25",
+    "real": 121.4,
+    "simulada": 122.5
+   },
+   {
+    "oficina": "cartagena",
+    "fecha": "2026-05-26",
+    "real": 92.5,
+    "simulada": 80.7
+   },
+   {
+    "oficina": "cartagena",
+    "fecha": "2026-05-27",
+    "real": 83.8,
+    "simulada": 76.5
+   },
+   {
+    "oficina": "cartagena",
+    "fecha": "2026-05-28",
+    "real": 74.7,
+    "simulada": 62
+   },
+   {
+    "oficina": "cartagena",
+    "fecha": "2026-05-29",
+    "real": 77,
+    "simulada": 58.9
+   },
+   {
+    "oficina": "caucasia",
+    "fecha": "2026-05-25",
+    "real": 21.4,
+    "simulada": 16.9
+   },
+   {
+    "oficina": "caucasia",
+    "fecha": "2026-05-26",
+    "real": 10.1,
+    "simulada": 16.7
+   },
+   {
+    "oficina": "caucasia",
+    "fecha": "2026-05-27",
+    "real": 12.6,
+    "simulada": 9.1
+   },
+   {
+    "oficina": "caucasia",
+    "fecha": "2026-05-28",
+    "real": 5.9,
+    "simulada": 6.6
+   },
+   {
+    "oficina": "caucasia",
+    "fecha": "2026-05-29",
+    "real": 3.3,
+    "simulada": 2
+   },
+   {
+    "oficina": "cerete",
+    "fecha": "2026-05-25",
+    "real": 16.9,
+    "simulada": 13.9
+   },
+   {
+    "oficina": "cerete",
+    "fecha": "2026-05-26",
+    "real": 7.1,
+    "simulada": 1.8
+   },
+   {
+    "oficina": "cerete",
+    "fecha": "2026-05-27",
+    "real": 7.2,
+    "simulada": 4.9
+   },
+   {
+    "oficina": "cerete",
+    "fecha": "2026-05-28",
+    "real": 17,
+    "simulada": 9.6
+   },
+   {
+    "oficina": "cerete",
+    "fecha": "2026-05-29",
+    "real": 9.2,
+    "simulada": 3.2
+   },
+   {
+    "oficina": "corozal",
+    "fecha": "2026-05-25",
+    "real": 25.5,
+    "simulada": 35.3
+   },
+   {
+    "oficina": "corozal",
+    "fecha": "2026-05-26",
+    "real": 17.4,
+    "simulada": 7.8
+   },
+   {
+    "oficina": "corozal",
+    "fecha": "2026-05-27",
+    "real": 6.9,
+    "simulada": 10.8
+   },
+   {
+    "oficina": "corozal",
+    "fecha": "2026-05-28",
+    "real": 18.4,
+    "simulada": 19.4
+   },
+   {
+    "oficina": "corozal",
+    "fecha": "2026-05-29",
+    "real": 8.1,
+    "simulada": 2.7
+   },
+   {
+    "oficina": "lorica",
+    "fecha": "2026-05-25",
+    "real": 13.4,
+    "simulada": 4.5
+   },
+   {
+    "oficina": "lorica",
+    "fecha": "2026-05-26",
+    "real": 9.2,
+    "simulada": 3
+   },
+   {
+    "oficina": "lorica",
+    "fecha": "2026-05-27",
+    "real": 5,
+    "simulada": 2.1
+   },
+   {
+    "oficina": "lorica",
+    "fecha": "2026-05-28",
+    "real": 5.4,
+    "simulada": 4
+   },
+   {
+    "oficina": "lorica",
+    "fecha": "2026-05-29",
+    "real": 3.1,
+    "simulada": 1.6
+   },
+   {
+    "oficina": "magangue",
+    "fecha": "2026-05-25",
+    "real": 34,
+    "simulada": 39.8
+   },
+   {
+    "oficina": "magangue",
+    "fecha": "2026-05-26",
+    "real": 15.8,
+    "simulada": 6.8
+   },
+   {
+    "oficina": "magangue",
+    "fecha": "2026-05-27",
+    "real": 29.4,
+    "simulada": 10.3
+   },
+   {
+    "oficina": "magangue",
+    "fecha": "2026-05-28",
+    "real": 14.9,
+    "simulada": 7.2
+   },
+   {
+    "oficina": "magangue",
+    "fecha": "2026-05-29",
+    "real": 6.8,
+    "simulada": 1.8
+   },
+   {
+    "oficina": "mompox",
+    "fecha": "2026-05-25",
+    "real": 17.7,
+    "simulada": 5.8
+   },
+   {
+    "oficina": "mompox",
+    "fecha": "2026-05-26",
+    "real": 17.7,
+    "simulada": 18.8
+   },
+   {
+    "oficina": "mompox",
+    "fecha": "2026-05-27",
+    "real": 21.4,
+    "simulada": 10.2
+   },
+   {
+    "oficina": "mompox",
+    "fecha": "2026-05-28",
+    "real": 8.3,
+    "simulada": 9.6
+   },
+   {
+    "oficina": "mompox",
+    "fecha": "2026-05-29",
+    "real": 16.1,
+    "simulada": 14.7
+   },
+   {
+    "oficina": "monteria",
+    "fecha": "2026-05-25",
+    "real": 28.7,
+    "simulada": 25
+   },
+   {
+    "oficina": "monteria",
+    "fecha": "2026-05-26",
+    "real": 27.6,
+    "simulada": 15.1
+   },
+   {
+    "oficina": "monteria",
+    "fecha": "2026-05-27",
+    "real": 22.5,
+    "simulada": 9.1
+   },
+   {
+    "oficina": "monteria",
+    "fecha": "2026-05-28",
+    "real": 39.6,
+    "simulada": 30.2
+   },
+   {
+    "oficina": "monteria",
+    "fecha": "2026-05-29",
+    "real": 23,
+    "simulada": 33.6
+   },
+   {
+    "oficina": "planeta-rica",
+    "fecha": "2026-05-25",
+    "real": 9.8,
+    "simulada": 4.8
+   },
+   {
+    "oficina": "planeta-rica",
+    "fecha": "2026-05-26",
+    "real": 1.4,
+    "simulada": 0.8
+   },
+   {
+    "oficina": "planeta-rica",
+    "fecha": "2026-05-27",
+    "real": 3.3,
+    "simulada": 4.4
+   },
+   {
+    "oficina": "planeta-rica",
+    "fecha": "2026-05-28",
+    "real": 1,
+    "simulada": 1.5
+   },
+   {
+    "oficina": "planeta-rica",
+    "fecha": "2026-05-29",
+    "real": 3.9,
+    "simulada": 4.6
+   },
+   {
+    "oficina": "sahagun",
+    "fecha": "2026-05-25",
+    "real": 33.6,
+    "simulada": 19.4
+   },
+   {
+    "oficina": "sahagun",
+    "fecha": "2026-05-26",
+    "real": 31.3,
+    "simulada": 14.7
+   },
+   {
+    "oficina": "sahagun",
+    "fecha": "2026-05-27",
+    "real": 22.1,
+    "simulada": 7.5
+   },
+   {
+    "oficina": "sahagun",
+    "fecha": "2026-05-28",
+    "real": 3.7,
+    "simulada": 0.8
+   },
+   {
+    "oficina": "sahagun",
+    "fecha": "2026-05-29",
+    "real": 13.4,
+    "simulada": 15.6
+   },
+   {
+    "oficina": "sincelejo",
+    "fecha": "2026-05-25",
+    "real": 55.3,
+    "simulada": 77.8
+   },
+   {
+    "oficina": "sincelejo",
+    "fecha": "2026-05-26",
+    "real": 66,
+    "simulada": 77.6
+   },
+   {
+    "oficina": "sincelejo",
+    "fecha": "2026-05-27",
+    "real": 52.8,
+    "simulada": 42.7
+   },
+   {
+    "oficina": "sincelejo",
+    "fecha": "2026-05-28",
+    "real": 55.6,
+    "simulada": 64.3
+   },
+   {
+    "oficina": "sincelejo",
+    "fecha": "2026-05-29",
+    "real": 52.3,
+    "simulada": 96.5
+   },
+   {
+    "oficina": "tolu",
+    "fecha": "2026-05-25",
+    "real": 19.9,
+    "simulada": 14.2
+   },
+   {
+    "oficina": "tolu",
+    "fecha": "2026-05-26",
+    "real": 16.7,
+    "simulada": 32.2
+   },
+   {
+    "oficina": "tolu",
+    "fecha": "2026-05-27",
+    "real": 15.2,
+    "simulada": 16.9
+   },
+   {
+    "oficina": "tolu",
+    "fecha": "2026-05-28",
+    "real": 17.3,
+    "simulada": 10
+   },
+   {
+    "oficina": "tolu",
+    "fecha": "2026-05-29",
+    "real": 11.3,
+    "simulada": 12.3
+   },
+   {
+    "oficina": "turbaco",
+    "fecha": "2026-05-25",
+    "real": 39.5,
+    "simulada": 38.3
+   },
+   {
+    "oficina": "turbaco",
+    "fecha": "2026-05-26",
+    "real": 35.6,
+    "simulada": 17.1
+   },
+   {
+    "oficina": "turbaco",
+    "fecha": "2026-05-27",
+    "real": 36.6,
+    "simulada": 12.4
+   },
+   {
+    "oficina": "turbaco",
+    "fecha": "2026-05-28",
+    "real": 20.5,
+    "simulada": 17
+   },
+   {
+    "oficina": "turbaco",
+    "fecha": "2026-05-29",
+    "real": 37.9,
+    "simulada": 41.2
+   }
+  ]
+ },
+ "resultados": {
+  "dias": [
+   {
+    "fecha": "2026-05-25",
+    "agendadas": 84,
+    "movimientosPool": 7,
+    "totales": {
+     "hoy": {
+      "turnos": 1455,
+      "atendidos": 1325.7,
+      "abandonos": 129.3,
+      "horasCliente": 1068.9,
+      "esperaMedia": 43.7
+     },
+     "malla": {
+      "turnos": 1455,
+      "atendidos": 1350.7,
+      "abandonos": 104.3,
+      "horasCliente": 876.9,
+      "esperaMedia": 35.8
+     },
+     "pool": {
+      "turnos": 1455,
+      "atendidos": 1364.7,
+      "abandonos": 90.3,
+      "horasCliente": 759.3,
+      "esperaMedia": 31
+     },
+     "agenda": {
+      "turnos": 1455,
+      "atendidos": 1380.3,
+      "abandonos": 74.7,
+      "horasCliente": 636.5,
+      "esperaMedia": 26
+     }
+    }
+   },
+   {
+    "fecha": "2026-05-26",
+    "agendadas": 76,
+    "movimientosPool": 5,
+    "totales": {
+     "hoy": {
+      "turnos": 1287,
+      "atendidos": 1201.3,
+      "abandonos": 85.8,
+      "horasCliente": 707,
+      "esperaMedia": 32.7
+     },
+     "malla": {
+      "turnos": 1287,
+      "atendidos": 1224.8,
+      "abandonos": 62.2,
+      "horasCliente": 491.8,
+      "esperaMedia": 22.9
+     },
+     "pool": {
+      "turnos": 1287,
+      "atendidos": 1229.7,
+      "abandonos": 57.3,
+      "horasCliente": 457,
+      "esperaMedia": 21.2
+     },
+     "agenda": {
+      "turnos": 1287,
+      "atendidos": 1241.7,
+      "abandonos": 45.3,
+      "horasCliente": 360.6,
+      "esperaMedia": 16.7
+     }
+    }
+   },
+   {
+    "fecha": "2026-05-27",
+    "agendadas": 75,
+    "movimientosPool": 4,
+    "totales": {
+     "hoy": {
+      "turnos": 1252,
+      "atendidos": 1185.6,
+      "abandonos": 66.4,
+      "horasCliente": 546,
+      "esperaMedia": 25.9
+     },
+     "malla": {
+      "turnos": 1252,
+      "atendidos": 1196.9,
+      "abandonos": 55.1,
+      "horasCliente": 458.4,
+      "esperaMedia": 21.9
+     },
+     "pool": {
+      "turnos": 1252,
+      "atendidos": 1210,
+      "abandonos": 42,
+      "horasCliente": 354,
+      "esperaMedia": 16.9
+     },
+     "agenda": {
+      "turnos": 1252,
+      "atendidos": 1218.3,
+      "abandonos": 33.8,
+      "horasCliente": 274.7,
+      "esperaMedia": 13.1
+     }
+    }
+   },
+   {
+    "fecha": "2026-05-28",
+    "agendadas": 45,
+    "movimientosPool": 8,
+    "totales": {
+     "hoy": {
+      "turnos": 1134,
+      "atendidos": 1068.8,
+      "abandonos": 65.2,
+      "horasCliente": 554.2,
+      "esperaMedia": 29.3
+     },
+     "malla": {
+      "turnos": 1134,
+      "atendidos": 1077.9,
+      "abandonos": 56.1,
+      "horasCliente": 470.7,
+      "esperaMedia": 24.9
+     },
+     "pool": {
+      "turnos": 1134,
+      "atendidos": 1088.9,
+      "abandonos": 45.1,
+      "horasCliente": 367.9,
+      "esperaMedia": 19.4
+     },
+     "agenda": {
+      "turnos": 1134,
+      "atendidos": 1097.1,
+      "abandonos": 36.9,
+      "horasCliente": 310.7,
+      "esperaMedia": 16.3
+     }
+    }
+   },
+   {
+    "fecha": "2026-05-29",
+    "agendadas": 33,
+    "movimientosPool": 6,
+    "totales": {
+     "hoy": {
+      "turnos": 743,
+      "atendidos": 687.4,
+      "abandonos": 55.6,
+      "horasCliente": 466.1,
+      "esperaMedia": 37.8
+     },
+     "malla": {
+      "turnos": 743,
+      "atendidos": 695.1,
+      "abandonos": 47.9,
+      "horasCliente": 401.7,
+      "esperaMedia": 31.8
+     },
+     "pool": {
+      "turnos": 743,
+      "atendidos": 695,
+      "abandonos": 48,
+      "horasCliente": 407.3,
+      "esperaMedia": 32.9
+     },
+     "agenda": {
+      "turnos": 743,
+      "atendidos": 700.8,
+      "abandonos": 42.2,
+      "horasCliente": 353.9,
+      "esperaMedia": 28.5
+     }
+    }
+   }
+  ],
+  "semana": {
+   "hoy": {
+    "horasCliente": 3342,
+    "abandonos": 402,
+    "turnos": 5871,
+    "esperaMedia": 33.9
+   },
+   "malla": {
+    "horasCliente": 2699,
+    "abandonos": 326,
+    "turnos": 5871,
+    "esperaMedia": 27.3
+   },
+   "pool": {
+    "horasCliente": 2346,
+    "abandonos": 283,
+    "turnos": 5871,
+    "esperaMedia": 23.8
+   },
+   "agenda": {
+    "horasCliente": 1936,
+    "abandonos": 233,
+    "turnos": 5871,
+    "esperaMedia": 19.6
+   }
+  }
+ },
+ "sensibilidad": [
+  {
+   "fraccionVirtual": 0,
+   "fraccionAgendable": 0,
+   "reduccion": 0.183
+  },
+  {
+   "fraccionVirtual": 0,
+   "fraccionAgendable": 0.05,
+   "reduccion": 0.203
+  },
+  {
+   "fraccionVirtual": 0,
+   "fraccionAgendable": 0.15,
+   "reduccion": 0.298
+  },
+  {
+   "fraccionVirtual": 0,
+   "fraccionAgendable": 0.25,
+   "reduccion": 0.355
+  },
+  {
+   "fraccionVirtual": 0.25,
+   "fraccionAgendable": 0,
+   "reduccion": 0.278
+  },
+  {
+   "fraccionVirtual": 0.25,
+   "fraccionAgendable": 0.05,
+   "reduccion": 0.296
+  },
+  {
+   "fraccionVirtual": 0.25,
+   "fraccionAgendable": 0.15,
+   "reduccion": 0.394
+  },
+  {
+   "fraccionVirtual": 0.25,
+   "fraccionAgendable": 0.25,
+   "reduccion": 0.444
+  },
+  {
+   "fraccionVirtual": 0.5,
+   "fraccionAgendable": 0,
+   "reduccion": 0.292
+  },
+  {
+   "fraccionVirtual": 0.5,
+   "fraccionAgendable": 0.05,
+   "reduccion": 0.31
+  },
+  {
+   "fraccionVirtual": 0.5,
+   "fraccionAgendable": 0.15,
+   "reduccion": 0.407
+  },
+  {
+   "fraccionVirtual": 0.5,
+   "fraccionAgendable": 0.25,
+   "reduccion": 0.456
+  },
+  {
+   "fraccionVirtual": 0.75,
+   "fraccionAgendable": 0,
+   "reduccion": 0.297
+  },
+  {
+   "fraccionVirtual": 0.75,
+   "fraccionAgendable": 0.05,
+   "reduccion": 0.314
+  },
+  {
+   "fraccionVirtual": 0.75,
+   "fraccionAgendable": 0.15,
+   "reduccion": 0.411
+  },
+  {
+   "fraccionVirtual": 0.75,
+   "fraccionAgendable": 0.25,
+   "reduccion": 0.461
+  }
+ ]
+}

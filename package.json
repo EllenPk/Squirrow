@@ -1,0 +1,28 @@
+{
+  "name": "squirrow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Squirrow: asignación inteligente de turnos y recursos para oficinas de atención. Proyecto Retos CUC — reto Surtigas.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "datos": "node scripts/procesar-digiturno.mjs",
+    "validar": "node scripts/validar-modelos.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "demo": "node scripts/build-demo.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "next": "16.4.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

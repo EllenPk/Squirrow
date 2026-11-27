@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+demo/
+# El reporte original del Digiturno tiene datos personales: nunca se versiona.
+data/*.xlsx
+data/*.csv
